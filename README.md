@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.png" alt="Asteria Launcher Logo" width="112" height="112" />
+  <img src="assets/asteria-icon.png" alt="Asteria Launcher Logo" width="112" height="112" />
 </p>
 
 <h1 align="center">Asteria Launcher</h1>
